@@ -103,6 +103,18 @@ h1 {
     background-image: url("/assets/covers/monkeymart.png");
     background-size: cover;
 }
+#ddlc-card {
+    background-image: url("/assets/covers/ddlc.jpg");
+    background-size: cover;
+}
+#planetclicker-card {
+    background-image: url("/assets/covers/planetclicker.png");
+    background-size: cover;
+}
+#deltarune-card {
+    background-image: url("/assets/covers/deltarune.jpg");
+    background-size: cover;
+}
 
 #frame {
     display: flex;
