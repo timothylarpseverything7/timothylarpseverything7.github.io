@@ -46,6 +46,10 @@
                         document.querySelector("iframe").style.width = "100%";
                         document.querySelector("iframe").style.aspectRatio = "16 / 9";
                     }
+
+                    if (gName == "halflife") { 
+                        document.querySelector("#description").innerHTML += f`<br><br><a href=${gData['frame']}>If controls don't work, click here to open in fullscreen.`;
+                    }
                 }
                 window.onload = () => { start() }
             </script>
