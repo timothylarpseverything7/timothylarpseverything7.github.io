@@ -22,7 +22,7 @@
                     document.querySelector("iframe").src = gData['frame'];
                     document.getElementById("description").innerHTML = gData['description'];
 
-                    if (gName == "ultrakill" || gName == "monkeymart" || gName == "mc" || gName == "ddlc") {
+                    if (gName == "ultrakill" || gName == "monkeymart" || gName == "mc" || gName == "ddlc" || gName == "halflife") {
                         document.querySelector("iframe").width = "1280";
                         document.querySelector("iframe").height = "720";
                     }
@@ -32,6 +32,10 @@
                     }
                     if (gName == "deltarune") { 
                         document.querySelector("iframe").width = "640";
+                        document.querySelector("iframe").height = "480";
+                    }
+                    if (gName == "minesweeper") { 
+                        document.querySelector("iframe").width = "100%";
                         document.querySelector("iframe").height = "480";
                     }
 

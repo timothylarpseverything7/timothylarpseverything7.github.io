@@ -24,7 +24,7 @@ h1 {
     width: 90%;
 }
 
-#big-br {
+.big-br {
     display: block;
     height: 3rem;
 }
@@ -113,6 +113,13 @@ h1 {
 }
 #deltarune-card {
     background-image: url("/assets/covers/deltarune.jpg");
+}
+#minesweeper-card {
+    background-image: url("/assets/covers/minesweeper.png");
+    background-size: 110%;
+}
+#halflife-card {
+    background-image: url("/assets/covers/halflife.jpg");
     background-size: cover;
 }
 
@@ -135,4 +142,23 @@ button {
 
 .section-row {
     margin-bottom: 5px;
+}
+
+#subtitle {
+    margin-bottom: 2rem;
+}
+
+#tim-info-flex {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+#tim-info-flex img {
+    width: 384px;
+    height: 300px;
+}
+
+#tim-info-title {
+    margin-bottom: 1rem;
 }
